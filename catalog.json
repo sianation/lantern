@@ -1,0 +1,271 @@
+{
+ "parts": {
+  "start": [
+   0,
+   480000
+  ],
+  "plain": [
+   480000,
+   480000
+  ],
+  "bell": [
+   960000,
+   480000
+  ],
+  "settle": [
+   1440000,
+   960000
+  ],
+  "remind1": [
+   2400000,
+   480000
+  ],
+  "remind2": [
+   2880000,
+   480000
+  ],
+  "remind3": [
+   3360000,
+   480000
+  ],
+  "close": [
+   3840000,
+   480000
+  ],
+  "end": [
+   4320000,
+   192000
+  ],
+  "tail": [
+   4512000,
+   480000
+  ],
+  "fade": [
+   4992000,
+   480000
+  ]
+ },
+ "items": {
+  "day-1": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "e07b66d8",
+   "id": "day-1",
+   "kind": "day",
+   "title": "Come Back to the Breath",
+   "day": "Monday",
+   "sound": "sea",
+   "blurb": "A plain, steadying start to the week."
+  },
+  "day-2": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "1ec79dd1",
+   "id": "day-2",
+   "kind": "day",
+   "title": "A Lantern Through the Body",
+   "day": "Tuesday",
+   "sound": "tones",
+   "blurb": "A slow scan from your feet to the top of your head."
+  },
+  "day-3": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "854e60fb",
+   "id": "day-3",
+   "kind": "day",
+   "title": "Listening to the Harbour",
+   "day": "Wednesday",
+   "sound": "harbour",
+   "blurb": "Rest your attention on sound, near and far."
+  },
+  "day-4": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "5a3ec4ce",
+   "id": "day-4",
+   "kind": "day",
+   "title": "A Little Kindness",
+   "day": "Thursday",
+   "sound": "tones",
+   "blurb": "Good wishes for someone you love, for others, and for you."
+  },
+  "day-5": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "957abf8f",
+   "id": "day-5",
+   "kind": "day",
+   "title": "Letting the Week Go",
+   "day": "Friday",
+   "sound": "sea",
+   "blurb": "Put the week down, one breath out at a time."
+  },
+  "day-6": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "22438694",
+   "id": "day-6",
+   "kind": "day",
+   "title": "Small Good Things",
+   "day": "Saturday",
+   "sound": "harbour",
+   "blurb": "Gratitude without the pressure to feel cheerful."
+  },
+  "day-7": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "ea58c3df",
+   "id": "day-7",
+   "kind": "day",
+   "title": "Nothing to Do",
+   "day": "Sunday",
+   "sound": "rain",
+   "blurb": "Permission to rest, with rain on the roof."
+  },
+  "sound-harbour": {
+   "bytes": 5472000,
+   "seconds": 684,
+   "v": "167401b0",
+   "id": "sound-harbour",
+   "kind": "sound"
+  },
+  "sound-hearth": {
+   "bytes": 5472000,
+   "seconds": 684,
+   "v": "17dc6c39",
+   "id": "sound-hearth",
+   "kind": "sound"
+  },
+  "sound-rain": {
+   "bytes": 5472000,
+   "seconds": 684,
+   "v": "47365f43",
+   "id": "sound-rain",
+   "kind": "sound"
+  },
+  "sound-sea": {
+   "bytes": 5472000,
+   "seconds": 684,
+   "v": "a4eb4359",
+   "id": "sound-sea",
+   "kind": "sound"
+  },
+  "sound-silence": {
+   "bytes": 5472000,
+   "seconds": 684,
+   "v": "20efeaa5",
+   "id": "sound-silence",
+   "kind": "sound"
+  },
+  "sound-tones": {
+   "bytes": 5472000,
+   "seconds": 684,
+   "v": "04ccf48f",
+   "id": "sound-tones",
+   "kind": "sound"
+  },
+  "story-ferry": {
+   "bytes": 5280000,
+   "seconds": 660,
+   "v": "b480c55c",
+   "id": "story-ferry",
+   "kind": "story",
+   "title": "The Night Ferry to Skerry Isle",
+   "sound": "sea",
+   "blurb": "A warm cabin, a slow crossing, and an island that is in no rush to arrive."
+  },
+  "story-lamplighter": {
+   "bytes": 5760000,
+   "seconds": 720,
+   "v": "146ca8c7",
+   "id": "story-lamplighter",
+   "kind": "story",
+   "title": "The Lamplighter of Tern Harbour",
+   "sound": "harbour",
+   "blurb": "Follow Edwin along the quay as he lights the evening lamps, one by one."
+  },
+  "story-long-1": {
+   "bytes": 28800000,
+   "seconds": 3600,
+   "v": "c94ce9b6",
+   "id": "story-long-1",
+   "kind": "story",
+   "title": "The Library Beneath the Mountain",
+   "sound": "hearth",
+   "blurb": "A long walk by lantern light, down to a library where the world keeps its quiet things."
+  },
+  "story-long-2": {
+   "bytes": 28800000,
+   "seconds": 3600,
+   "v": "63ada022",
+   "id": "story-long-2",
+   "kind": "story",
+   "title": "The Slow River to Ellory",
+   "sound": "harbour",
+   "blurb": "Seven bends of a river on a painted barge, with a kettle, a heron and a horse named Biscuit."
+  },
+  "story-long-3": {
+   "bytes": 28800000,
+   "seconds": 3600,
+   "v": "d99aee65",
+   "id": "story-long-3",
+   "kind": "story",
+   "title": "The Inn at the Top of the Snow",
+   "sound": "hearth",
+   "blurb": "A snowed-in evening at an inn where the soup is hot and the road is closed until spring."
+  },
+  "story-mapmaker": {
+   "bytes": 5280000,
+   "seconds": 660,
+   "v": "d90d9dfa",
+   "id": "story-mapmaker",
+   "kind": "story",
+   "title": "The Mapmaker's Attic",
+   "sound": "rain",
+   "blurb": "Rain on the roof, ink on paper, and a map of somewhere very quiet."
+  },
+  "story-teagarden": {
+   "bytes": 5280000,
+   "seconds": 660,
+   "v": "1f7878ef",
+   "id": "story-teagarden",
+   "kind": "story",
+   "title": "The Tea Garden Above the Bay",
+   "sound": "sea",
+   "blurb": "Closing time in a terraced garden, where the flowers go to sleep first."
+  },
+  "story-train": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "c90b4358",
+   "id": "story-train",
+   "kind": "story",
+   "title": "The Last Train Along the Estuary",
+   "sound": "harbour",
+   "blurb": "An empty carriage, a branch line, and stations where nobody needs to get off."
+  },
+  "walk-1": {
+   "bytes": 4800000,
+   "seconds": 600,
+   "v": "70bb5a09",
+   "id": "walk-1",
+   "kind": "walk",
+   "title": "Twenty Slow Steps",
+   "place": "Indoors or a garden",
+   "sound": "tones",
+   "blurb": "A very slow walk, back and forth, in any quiet space."
+  },
+  "walk-2": {
+   "bytes": 7200000,
+   "seconds": 900,
+   "v": "f259c25c",
+   "id": "walk-2",
+   "kind": "walk",
+   "title": "The Long Way Round",
+   "place": "Outdoors",
+   "sound": "harbour",
+   "blurb": "Fifteen minutes outside, opening up one sense at a time."
+  }
+ }
+}

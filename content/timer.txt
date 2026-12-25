@@ -1,0 +1,23 @@
+settle: 120
+Welcome. Find a way of sitting that you can keep for a while. |5
+Let your back be upright, but not stiff. Let your hands rest. |7
+Close your eyes, or lower them. |6
+Take one slow breath in. |4
+And a long breath out. |8
+Now let the breath be ordinary. Find the place where you feel it most easily. |12
+Whenever you wander off, come back to that place. There is nothing else to remember. |12
+I'll leave you to it. |10
+
+remind1: 60
+If your mind has wandered, come back to this breath. |50
+
+remind2: 60
+Let your shoulders drop. Soften your face. And begin again. |50
+
+remind3: 60
+Nothing to fix. Just this breath, and then the next one. |50
+
+close: 60
+We are near the end now. Let your attention widen. Feel your whole body sitting here. |14
+Hear the sounds around you. Take one deeper breath. |14
+When the bell rings, open your eyes in your own time. |10

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Lantern</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sleep stories, a ten-minute daily meditation, timed sits and walking meditations.">
+<meta name="theme-color" content="#1d1026">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Lantern">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/180.png">
+<link rel="icon" href="icons/192.png">
+<link rel="preload" href="fonts/averia.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="view" tabindex="-1"></main>
+<nav id="tabs" aria-label="Main">
+  <a href="#today"><svg viewBox="0 0 24 24"><path d="M12 2v2M8 7h8l-1-3H9ZM8 7l1 11h6l1-11M7 21h10M9 18v3M15 18v3"/></svg>Today</a>
+  <a href="#sleep"><svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/></svg>Sleep</a>
+  <a href="#sit"><svg viewBox="0 0 24 24"><path d="M5 17a7 7 0 0 1 14 0ZM3 20h18M12 7V4"/></svg>Sit</a>
+  <a href="#walk"><svg viewBox="0 0 24 24"><path d="M4 21c1-5 8-4 9-8S8 8 10 4M20 21c0-4-3-5-3-8s3-4 1-9"/></svg>Walk</a>
+</nav>
+<section id="player" role="dialog" aria-modal="true" aria-label="Player" hidden></section>
+<audio id="audio" playsinline preload="auto"></audio>
+<p id="toast" role="status" aria-live="polite"></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>
